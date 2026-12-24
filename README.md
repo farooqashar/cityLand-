@@ -14,9 +14,9 @@ Note: the Teleport API used by the app may no longer be available, in which case
 
 ## Tech stack
 
-- Next.js 10
-- React 17 (hooks)
-- Material-UI v4 (`@material-ui/core`)
+- Next.js 16 (pages router)
+- React 19 (hooks)
+- MUI (`@mui/material`)
 - axios
 - CSS modules (`pages/app.module.css`)
 
@@ -29,12 +29,13 @@ npm run build    # production build
 npm run start    # serve the production build
 ```
 
-The dependencies are pinned to 2021-era versions (Next.js 10, React 17), so an older Node.js release may be needed.
+Requires Node.js 24 (set in `package.json` under `engines`).
 
 ## Project structure
 
 ```
 pages/
+  _app.jsx          # MUI theme
   index.jsx         # landing page
   cityMain.jsx      # fetches and lists score categories
   citySelected.jsx  # shows the selected category's score

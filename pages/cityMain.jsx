@@ -1,14 +1,14 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import React, { useState, useEffect } from "react";
-import Button from '@material-ui/core/Button';
-import Typography from '@material-ui/core/Typography';
+import Button from '@mui/material/Button';
+import Typography from '@mui/material/Typography';
 import axios from "axios";
 import CitySelected from './citySelected';
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardContent from '@material-ui/core/CardContent';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
 import styles from './app.module.css';
 
 
@@ -45,9 +45,7 @@ export default function collegeMain() {
 
     if (selectedData.length != 0) {
         return (
-            <Link target="_blank" href="/citySelected">
-              <CitySelected selectedData = {selectedData} citySelected = {citySelected}></CitySelected>
-            </Link>
+            <CitySelected selectedData = {selectedData} citySelected = {citySelected}></CitySelected>
         )
     }
 
@@ -83,9 +81,7 @@ export default function collegeMain() {
 
           <CardActions style={{justifyContent: 'center'}}>
 
-            <Link href="/">
-              <Button color = "primary">Back to Home</Button>
-            </Link>
+            <Button component={Link} href="/" color="primary">Back to Home</Button>
 
             {/* <Button onClick = {() => onclick(data[Math.floor(Math.random() * data.length) + 1])} color = "primary">I am Feeling Lucky!</Button> */}
 

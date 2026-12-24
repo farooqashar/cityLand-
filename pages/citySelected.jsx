@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import Head from 'next/head';
 import React, { useState, useEffect } from "react";
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardContent from '@material-ui/core/CardContent';
-import Typography from '@material-ui/core/Typography';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
+import Typography from '@mui/material/Typography';
 import styles from './app.module.css';
 
 
@@ -39,9 +39,7 @@ export default function CitySelected(props) {
 
           <CardActions style={{justifyContent: 'center'}}>
 
-            <Link href="/">
-              <Button color = "primary">Back to Home</Button>
-            </Link>
+            <Button component={Link} href="/" color="primary">Back to Home</Button>
 
           </CardActions>
 
